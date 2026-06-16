@@ -1,0 +1,11 @@
+# Ignore compiled executables
+*.exe
+*.out
+bbc
+
+# Ignore neural network binary binaries (keep source code only)
+*.bin
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
