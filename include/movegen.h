@@ -15,6 +15,8 @@ void init_leapers_attacks();
 void init_sliders_attacks(int is_bishop);
 void init_magic_numbers();
 
+U64 get_random_U64_number();
+
 // Attack checking
 int is_square_attacked(const Board *board, int square, int side);
 

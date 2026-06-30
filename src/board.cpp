@@ -6,6 +6,85 @@
 #include "../include/movegen.h"
 
 
+
+// --- Global Data Definitions ---
+U64 piece_keys[12][64];
+U64 enpassant_keys[64];
+U64 castle_keys[16];
+U64 side_key;
+
+// FEN parsing helpers
+int char_pieces[128] = {0}; // Ensure this gets populated like your original code, or copy your original array
+
+void init_char_pieces() {   //WILL HAVE TO CALL THIS IN INIT ALL FUNCTION
+    char_pieces['P'] = P; char_pieces['N'] = N; char_pieces['B'] = B; 
+    char_pieces['R'] = R; char_pieces['Q'] = Q; char_pieces['K'] = K;
+    char_pieces['p'] = p; char_pieces['n'] = n; char_pieces['b'] = b; 
+    char_pieces['r'] = r; char_pieces['q'] = q; char_pieces['k'] = k;
+}
+
+
+const char *square_to_coordinates[] = {
+    "a8", "b8", "c8", "d8", "e8", "f8", "g8", "h8",
+    "a7", "b7", "c7", "d7", "e7", "f7", "g7", "h7",
+    "a6", "b6", "c6", "d6", "e6", "f6", "g6", "h6",
+    "a5", "b5", "c5", "d5", "e5", "f5", "g5", "h5",
+    "a4", "b4", "c4", "d4", "e4", "f4", "g4", "h4",
+    "a3", "b3", "c3", "d3", "e3", "f3", "g3", "h3",
+    "a2", "b2", "c2", "d2", "e2", "f2", "g2", "h2",
+    "a1", "b1", "c1", "d1", "e1", "f1", "g1", "h1"
+};
+
+// --- Missing Hash Initialization Function ---
+extern U64 get_random_U64_number(); // From movegen.cpp
+
+void init_random_keys() {
+    for (int piece = P; piece <= k; piece++) {
+        for (int square = 0; square < 64; square++) {
+            piece_keys[piece][square] = get_random_U64_number();
+        }
+    }
+    for (int square = 0; square < 64; square++) {
+        enpassant_keys[square] = get_random_U64_number();
+    }
+    for (int i = 0; i < 16; i++) {
+        castle_keys[i] = get_random_U64_number();
+    }
+    side_key = get_random_U64_number();
+}
+
+
+U64 generate_hash_key(const Board *board) {
+    U64 final_key = 0ULL;
+    
+    // 1. Hash pieces on the board
+    for (int piece = P; piece <= k; piece++) {
+        U64 bitboard = board->bitboards[piece];
+        while (bitboard) {
+            int square = get_ls1b_index(bitboard);
+            final_key ^= piece_keys[piece][square];
+            bitboard &= bitboard - 1; // Clear LS1B
+        }
+    }
+    
+    // 2. Hash en passant square if available
+    if (board->enpassant != no_sq) {
+        final_key ^= enpassant_keys[board->enpassant];
+    }
+    
+    // 3. Hash castling rights
+    final_key ^= castle_keys[board->castle];
+    
+    // 4. Hash side to move (only if it is black's turn)
+    if (board->side == black) {
+        final_key ^= side_key;
+    }
+    
+    return final_key;
+}
+
+
+
 // castling rights update constants
 const int castling_rights[64] = {
      7, 15, 15, 15,  3, 15, 15, 11,

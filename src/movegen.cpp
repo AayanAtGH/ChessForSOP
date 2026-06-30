@@ -607,6 +607,45 @@ U64 set_occupancy(int index,int bits_in_mask, U64 attack_mask ){
 
 
 
+
+
+// Pseudo-random number state
+unsigned int random_state = 1804289383;
+
+// Generate 32-bit pseudo-random number
+unsigned int get_random_U32_number() {
+    unsigned int number = random_state;
+    number ^= number << 13;
+    number ^= number >> 17;
+    number ^= number << 5;
+    random_state = number;
+    return number;
+}
+
+// Generate 64-bit pseudo-random number
+U64 get_random_U64_number() {
+    U64 n1, n2, n3, n4;
+    n1 = (U64)(get_random_U32_number()) & 0xFFFF;
+    n2 = (U64)(get_random_U32_number()) & 0xFFFF;
+    n3 = (U64)(get_random_U32_number()) & 0xFFFF;
+    n4 = (U64)(get_random_U32_number()) & 0xFFFF;
+    return n1 | (n2 << 16) | (n3 << 32) | (n4 << 48);
+}
+
+// Generate magic number candidate
+U64 generate_magic_number() {
+    return get_random_U64_number() & get_random_U64_number() & get_random_U64_number();
+}
+
+
+
+
+
+
+
+
+
+
 //find appropriate magic number
 U64 find_magic_number(int square ,int relevant_bits, int bishop){
 
@@ -851,7 +890,7 @@ static inline U64 get_queen_attacks(int square,U64 occupancy){
 
 
 //is current given square attacked BY the current given side?
-static inline int is_square_attacked(const Board *board, int square,int side){
+/*static inline*/ int is_square_attacked(const Board *board, int square,int side){
 
     //attack by white pawns
     if( (side==white) && 
@@ -895,8 +934,34 @@ static inline int is_square_attacked(const Board *board, int square,int side){
 
 
 
+extern const char *square_to_coordinates[]; // Grab this from board.cpp
+
+void add_move(moves *move_list, int move) {
+    move_list->moves[move_list->count] = move;
+    move_list->count++;
+}
+
+void print_move(int move) {
+    int source_square = get_move_source(move);
+    int target_square = get_move_target(move);
+    int promoted_piece = get_move_prom(move);
+
+    printf("%s%s", square_to_coordinates[source_square], square_to_coordinates[target_square]);
+    
+    if (promoted_piece) {
+        if (promoted_piece == Q || promoted_piece == q) printf("q");
+        else if (promoted_piece == R || promoted_piece == r) printf("r");
+        else if (promoted_piece == B || promoted_piece == b) printf("b");
+        else if (promoted_piece == N || promoted_piece == n) printf("n");
+    }
+}
+
+
+
+
+
 //generate all moves
-static inline void generate_moves(const Board * board, moves * move_list){
+/*static inline*/ void generate_moves(const Board * board, moves * move_list){
 
     //init move count
     move_list->count = 0;
