@@ -1,0 +1,639 @@
+{
+  "metrics": {
+    "white.isolated_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 2586,
+      "base_rate": 0.431,
+      "accuracy": 0.82,
+      "precision": 0.7396,
+      "recall": 0.9108,
+      "f1": 0.8163,
+      "square_f1": 0.6048
+    },
+    "white.isolated_queen_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 514,
+      "base_rate": 0.0857,
+      "accuracy": 0.9167,
+      "precision": 0.5124,
+      "recall": 0.6019,
+      "f1": 0.5536,
+      "square_f1": 0.404
+    },
+    "white.doubled_pawns": {
+      "mode": "hybrid_s1_s3",
+      "positives": 639,
+      "base_rate": 0.1065,
+      "accuracy": 0.9375,
+      "precision": 0.7719,
+      "recall": 0.6423,
+      "f1": 0.7012,
+      "square_f1": 0.5625
+    },
+    "white.backward_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 935,
+      "base_rate": 0.1558,
+      "accuracy": 0.8533,
+      "precision": 0.5111,
+      "recall": 0.7582,
+      "f1": 0.6106,
+      "square_f1": 0.4884
+    },
+    "white.passed_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1309,
+      "base_rate": 0.2182,
+      "accuracy": 0.9158,
+      "precision": 0.8272,
+      "recall": 0.8065,
+      "f1": 0.8167,
+      "square_f1": 0.6803
+    },
+    "white.pawn_lever": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1058,
+      "base_rate": 0.1763,
+      "accuracy": 0.9975,
+      "precision": 1.0,
+      "recall": 0.9847,
+      "f1": 0.9923,
+      "square_f1": 0.9927
+    },
+    "white.hanging_pawns": {
+      "mode": "hybrid_s1_s3",
+      "positives": 18,
+      "base_rate": 0.003,
+      "accuracy": 0.9975,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "square_f1": 0.0
+    },
+    "white.many_pawn_islands": {
+      "mode": "board_s1",
+      "positives": 1296,
+      "base_rate": 0.216,
+      "accuracy": 0.7625,
+      "precision": 0.4848,
+      "recall": 0.5818,
+      "f1": 0.5289
+    },
+    "white.outpost": {
+      "mode": "hybrid_s1_s3",
+      "positives": 418,
+      "base_rate": 0.0697,
+      "accuracy": 0.9608,
+      "precision": 0.7969,
+      "recall": 0.6,
+      "f1": 0.6846,
+      "square_f1": 0.6667
+    },
+    "white.bishop_pair": {
+      "mode": "board_s1",
+      "positives": 578,
+      "base_rate": 0.0963,
+      "accuracy": 0.9133,
+      "precision": 0.5125,
+      "recall": 0.7593,
+      "f1": 0.6119
+    },
+    "white.bad_bishop": {
+      "mode": "hybrid_s1_s3",
+      "positives": 593,
+      "base_rate": 0.0988,
+      "accuracy": 0.86,
+      "precision": 0.3543,
+      "recall": 0.5299,
+      "f1": 0.4247,
+      "square_f1": 0.3758
+    },
+    "white.rook_open_file": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1876,
+      "base_rate": 0.3127,
+      "accuracy": 0.8592,
+      "precision": 0.7544,
+      "recall": 0.8579,
+      "f1": 0.8028,
+      "square_f1": 0.7596
+    },
+    "white.rook_semi_open_file": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1278,
+      "base_rate": 0.213,
+      "accuracy": 0.7983,
+      "precision": 0.5179,
+      "recall": 0.793,
+      "f1": 0.6265,
+      "square_f1": 0.5487
+    },
+    "white.rook_on_seventh": {
+      "mode": "hybrid_s1_s3",
+      "positives": 219,
+      "base_rate": 0.0365,
+      "accuracy": 0.9792,
+      "precision": 0.7391,
+      "recall": 0.7234,
+      "f1": 0.7312,
+      "square_f1": 0.7347
+    },
+    "white.heavy_piece_battery": {
+      "mode": "hybrid_s1_s3",
+      "positives": 678,
+      "base_rate": 0.113,
+      "accuracy": 0.9583,
+      "precision": 0.7841,
+      "recall": 0.92,
+      "f1": 0.8466,
+      "square_f1": 0.8021
+    },
+    "white.knight_on_rim": {
+      "mode": "hybrid_s1_s3",
+      "positives": 351,
+      "base_rate": 0.0585,
+      "accuracy": 0.9967,
+      "precision": 0.9571,
+      "recall": 0.9853,
+      "f1": 0.971,
+      "square_f1": 0.9722
+    },
+    "white.undeveloped_minor_pieces": {
+      "mode": "hybrid_s1_s3",
+      "positives": 55,
+      "base_rate": 0.0092,
+      "accuracy": 0.9875,
+      "precision": 0.3636,
+      "recall": 0.3333,
+      "f1": 0.3478,
+      "square_f1": 0.2286
+    },
+    "white.space_advantage": {
+      "mode": "board_s1",
+      "positives": 1666,
+      "base_rate": 0.2777,
+      "accuracy": 0.815,
+      "precision": 0.648,
+      "recall": 0.7297,
+      "f1": 0.6864
+    },
+    "white.mobility_advantage": {
+      "mode": "board_s1",
+      "positives": 1404,
+      "base_rate": 0.234,
+      "accuracy": 0.7808,
+      "precision": 0.5103,
+      "recall": 0.6407,
+      "f1": 0.5681
+    },
+    "white.weak_pawn_shield": {
+      "mode": "hybrid_s1_s3",
+      "positives": 478,
+      "base_rate": 0.0797,
+      "accuracy": 0.9292,
+      "precision": 0.5328,
+      "recall": 0.6989,
+      "f1": 0.6047,
+      "square_f1": 0.6047
+    },
+    "white.king_in_center": {
+      "mode": "hybrid_s1_s3",
+      "positives": 339,
+      "base_rate": 0.0565,
+      "accuracy": 0.9825,
+      "precision": 0.7681,
+      "recall": 0.9138,
+      "f1": 0.8346,
+      "square_f1": 0.8346
+    },
+    "white.open_file_near_king": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1727,
+      "base_rate": 0.2878,
+      "accuracy": 0.8442,
+      "precision": 0.705,
+      "recall": 0.8212,
+      "f1": 0.7587,
+      "square_f1": 0.7587
+    },
+    "white.king_under_pressure": {
+      "mode": "board_s1",
+      "positives": 197,
+      "base_rate": 0.0328,
+      "accuracy": 0.9383,
+      "precision": 0.2167,
+      "recall": 0.325,
+      "f1": 0.26
+    },
+    "white.back_rank_weakness": {
+      "mode": "hybrid_s1_s3",
+      "positives": 2064,
+      "base_rate": 0.344,
+      "accuracy": 0.9217,
+      "precision": 0.8945,
+      "recall": 0.8904,
+      "f1": 0.8924,
+      "square_f1": 0.8924
+    },
+    "white.pinned_piece": {
+      "mode": "hybrid_s1_s3",
+      "positives": 789,
+      "base_rate": 0.1315,
+      "accuracy": 0.9133,
+      "precision": 0.6667,
+      "recall": 0.7,
+      "f1": 0.6829,
+      "square_f1": 0.6554
+    },
+    "white.skewered_piece": {
+      "mode": "board_s1",
+      "positives": 15,
+      "base_rate": 0.0025,
+      "accuracy": 0.9967,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "white.hanging_piece": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1601,
+      "base_rate": 0.2668,
+      "accuracy": 0.9625,
+      "precision": 0.9151,
+      "recall": 0.9417,
+      "f1": 0.9282,
+      "square_f1": 0.905
+    },
+    "white.fork": {
+      "mode": "hybrid_s1_s3",
+      "positives": 33,
+      "base_rate": 0.0055,
+      "accuracy": 0.9942,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "square_f1": 0.0
+    },
+    "white.discovered_attack_potential": {
+      "mode": "hybrid_s1_s3",
+      "positives": 234,
+      "base_rate": 0.039,
+      "accuracy": 0.9625,
+      "precision": 0.5,
+      "recall": 0.6222,
+      "f1": 0.5545,
+      "square_f1": 0.5333
+    },
+    "white.material_advantage": {
+      "mode": "board_s1",
+      "positives": 1322,
+      "base_rate": 0.2203,
+      "accuracy": 0.9108,
+      "precision": 0.85,
+      "recall": 0.7418,
+      "f1": 0.7922
+    },
+    "white.exchange_up": {
+      "mode": "board_s1",
+      "positives": 243,
+      "base_rate": 0.0405,
+      "accuracy": 0.995,
+      "precision": 0.9773,
+      "recall": 0.8958,
+      "f1": 0.9348
+    },
+    "white.opposite_colored_bishops": {
+      "mode": "board_s1",
+      "positives": 390,
+      "base_rate": 0.065,
+      "accuracy": 0.955,
+      "precision": 0.8644,
+      "recall": 0.5258,
+      "f1": 0.6538
+    },
+    "black.isolated_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 2483,
+      "base_rate": 0.4138,
+      "accuracy": 0.825,
+      "precision": 0.7996,
+      "recall": 0.7996,
+      "f1": 0.7996,
+      "square_f1": 0.6309
+    },
+    "black.isolated_queen_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 580,
+      "base_rate": 0.0967,
+      "accuracy": 0.8933,
+      "precision": 0.4775,
+      "recall": 0.7083,
+      "f1": 0.5705,
+      "square_f1": 0.509
+    },
+    "black.doubled_pawns": {
+      "mode": "hybrid_s1_s3",
+      "positives": 522,
+      "base_rate": 0.087,
+      "accuracy": 0.9342,
+      "precision": 0.6635,
+      "recall": 0.6106,
+      "f1": 0.6359,
+      "square_f1": 0.5173
+    },
+    "black.backward_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1231,
+      "base_rate": 0.2052,
+      "accuracy": 0.8675,
+      "precision": 0.688,
+      "recall": 0.6798,
+      "f1": 0.6839,
+      "square_f1": 0.5642
+    },
+    "black.passed_pawn": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1207,
+      "base_rate": 0.2012,
+      "accuracy": 0.9183,
+      "precision": 0.8312,
+      "recall": 0.7725,
+      "f1": 0.8008,
+      "square_f1": 0.6735
+    },
+    "black.pawn_lever": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1058,
+      "base_rate": 0.1763,
+      "accuracy": 0.9958,
+      "precision": 0.9848,
+      "recall": 0.9898,
+      "f1": 0.9873,
+      "square_f1": 0.9856
+    },
+    "black.hanging_pawns": {
+      "mode": "hybrid_s1_s3",
+      "positives": 33,
+      "base_rate": 0.0055,
+      "accuracy": 0.9975,
+      "precision": 0.5,
+      "recall": 0.3333,
+      "f1": 0.4,
+      "square_f1": 0.25
+    },
+    "black.many_pawn_islands": {
+      "mode": "board_s1",
+      "positives": 1332,
+      "base_rate": 0.222,
+      "accuracy": 0.7642,
+      "precision": 0.5026,
+      "recall": 0.6667,
+      "f1": 0.5732
+    },
+    "black.outpost": {
+      "mode": "hybrid_s1_s3",
+      "positives": 540,
+      "base_rate": 0.09,
+      "accuracy": 0.9342,
+      "precision": 0.6061,
+      "recall": 0.8772,
+      "f1": 0.7168,
+      "square_f1": 0.6926
+    },
+    "black.bishop_pair": {
+      "mode": "board_s1",
+      "positives": 550,
+      "base_rate": 0.0917,
+      "accuracy": 0.9342,
+      "precision": 0.5934,
+      "recall": 0.5625,
+      "f1": 0.5775
+    },
+    "black.bad_bishop": {
+      "mode": "hybrid_s1_s3",
+      "positives": 591,
+      "base_rate": 0.0985,
+      "accuracy": 0.8725,
+      "precision": 0.375,
+      "recall": 0.531,
+      "f1": 0.4396,
+      "square_f1": 0.3596
+    },
+    "black.rook_open_file": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1822,
+      "base_rate": 0.3037,
+      "accuracy": 0.89,
+      "precision": 0.8421,
+      "recall": 0.7869,
+      "f1": 0.8136,
+      "square_f1": 0.7651
+    },
+    "black.rook_semi_open_file": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1322,
+      "base_rate": 0.2203,
+      "accuracy": 0.825,
+      "precision": 0.5811,
+      "recall": 0.7963,
+      "f1": 0.6719,
+      "square_f1": 0.6047
+    },
+    "black.rook_on_seventh": {
+      "mode": "hybrid_s1_s3",
+      "positives": 202,
+      "base_rate": 0.0337,
+      "accuracy": 0.9792,
+      "precision": 0.6667,
+      "recall": 0.7805,
+      "f1": 0.7191,
+      "square_f1": 0.6882
+    },
+    "black.heavy_piece_battery": {
+      "mode": "hybrid_s1_s3",
+      "positives": 494,
+      "base_rate": 0.0823,
+      "accuracy": 0.9725,
+      "precision": 0.8585,
+      "recall": 0.8349,
+      "f1": 0.8465,
+      "square_f1": 0.7415
+    },
+    "black.knight_on_rim": {
+      "mode": "hybrid_s1_s3",
+      "positives": 500,
+      "base_rate": 0.0833,
+      "accuracy": 0.9958,
+      "precision": 0.9554,
+      "recall": 1.0,
+      "f1": 0.9772,
+      "square_f1": 0.9774
+    },
+    "black.undeveloped_minor_pieces": {
+      "mode": "hybrid_s1_s3",
+      "positives": 163,
+      "base_rate": 0.0272,
+      "accuracy": 0.9683,
+      "precision": 0.4528,
+      "recall": 0.7273,
+      "f1": 0.5581,
+      "square_f1": 0.5972
+    },
+    "black.space_advantage": {
+      "mode": "board_s1",
+      "positives": 721,
+      "base_rate": 0.1202,
+      "accuracy": 0.8892,
+      "precision": 0.5127,
+      "recall": 0.5912,
+      "f1": 0.5492
+    },
+    "black.mobility_advantage": {
+      "mode": "board_s1",
+      "positives": 565,
+      "base_rate": 0.0942,
+      "accuracy": 0.8358,
+      "precision": 0.307,
+      "recall": 0.5789,
+      "f1": 0.4012
+    },
+    "black.weak_pawn_shield": {
+      "mode": "hybrid_s1_s3",
+      "positives": 546,
+      "base_rate": 0.091,
+      "accuracy": 0.94,
+      "precision": 0.6378,
+      "recall": 0.757,
+      "f1": 0.6923,
+      "square_f1": 0.6923
+    },
+    "black.king_in_center": {
+      "mode": "hybrid_s1_s3",
+      "positives": 273,
+      "base_rate": 0.0455,
+      "accuracy": 0.9792,
+      "precision": 0.8929,
+      "recall": 0.7246,
+      "f1": 0.8,
+      "square_f1": 0.8
+    },
+    "black.open_file_near_king": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1726,
+      "base_rate": 0.2877,
+      "accuracy": 0.845,
+      "precision": 0.7318,
+      "recall": 0.7443,
+      "f1": 0.738,
+      "square_f1": 0.738
+    },
+    "black.king_under_pressure": {
+      "mode": "board_s1",
+      "positives": 273,
+      "base_rate": 0.0455,
+      "accuracy": 0.9483,
+      "precision": 0.4677,
+      "recall": 0.5,
+      "f1": 0.4833
+    },
+    "black.back_rank_weakness": {
+      "mode": "hybrid_s1_s3",
+      "positives": 2040,
+      "base_rate": 0.34,
+      "accuracy": 0.9075,
+      "precision": 0.9153,
+      "recall": 0.8141,
+      "f1": 0.8618,
+      "square_f1": 0.8618
+    },
+    "black.pinned_piece": {
+      "mode": "hybrid_s1_s3",
+      "positives": 891,
+      "base_rate": 0.1485,
+      "accuracy": 0.9225,
+      "precision": 0.8156,
+      "recall": 0.6319,
+      "f1": 0.7121,
+      "square_f1": 0.6742
+    },
+    "black.skewered_piece": {
+      "mode": "hybrid_s1_s3",
+      "positives": 21,
+      "base_rate": 0.0035,
+      "accuracy": 0.9967,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1": 0.3333,
+      "square_f1": 0.3333
+    },
+    "black.hanging_piece": {
+      "mode": "hybrid_s1_s3",
+      "positives": 1536,
+      "base_rate": 0.256,
+      "accuracy": 0.96,
+      "precision": 0.9141,
+      "recall": 0.9371,
+      "f1": 0.9255,
+      "square_f1": 0.9044
+    },
+    "black.fork": {
+      "mode": "hybrid_s1_s3",
+      "positives": 41,
+      "base_rate": 0.0068,
+      "accuracy": 0.9883,
+      "precision": 0.1,
+      "recall": 0.1667,
+      "f1": 0.125,
+      "square_f1": 0.0952
+    },
+    "black.discovered_attack_potential": {
+      "mode": "hybrid_s1_s3",
+      "positives": 240,
+      "base_rate": 0.04,
+      "accuracy": 0.955,
+      "precision": 0.4746,
+      "recall": 0.549,
+      "f1": 0.5091,
+      "square_f1": 0.5172
+    },
+    "black.material_advantage": {
+      "mode": "board_s1",
+      "positives": 1207,
+      "base_rate": 0.2012,
+      "accuracy": 0.9233,
+      "precision": 0.8421,
+      "recall": 0.7742,
+      "f1": 0.8067
+    },
+    "black.exchange_up": {
+      "mode": "board_s1",
+      "positives": 154,
+      "base_rate": 0.0257,
+      "accuracy": 0.9933,
+      "precision": 0.9565,
+      "recall": 0.7586,
+      "f1": 0.8462
+    },
+    "black.opposite_colored_bishops": {
+      "mode": "board_s1",
+      "positives": 390,
+      "base_rate": 0.065,
+      "accuracy": 0.955,
+      "precision": 0.8644,
+      "recall": 0.5258,
+      "f1": 0.6538
+    }
+  },
+  "skipped": {},
+  "representation": {
+    "type": "lc0_hybrid_s1_s3",
+    "weights": "C:\\Users\\Asus\\Desktop\\CodingPrac\\CHESS\\explainer\\tier2_concepts\\svm\\artifacts\\lc0_10x128.pb.gz",
+    "channels": 128,
+    "num_blocks": 10,
+    "policy_channels": 80,
+    "board_dim": 5127,
+    "square_dim": 1199
+  },
+  "n_positions": 6000,
+  "pgn": "C:\\Users\\Asus\\Desktop\\CodingPrac\\CHESS\\SOP_trial\\Kasparov.pgn"
+}

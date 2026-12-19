@@ -1,11 +1,53 @@
-# Ignore compiled executables
+# Compiled C++ binaries and build artifacts
 *.exe
 *.out
+*.o
 bbc
+obj/
 
-# Ignore neural network binary binaries (keep source code only)
+# Neural network raw binaries (keep existing tracked nnue.bin; ignore new exports)
 *.bin
 
-# Ignore OS-specific junk
+# Python environments & caches
+chess-nnue-env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local env files
+.env
+.env.*
+
+# Large generated datasets & model checkpoints (>50 MB, exceed GitHub 100 MB limit)
+# Regenerate using instructions in README.md:
+#   SOP_trial/retrieval_db.py        -> kasparov_db_*.pkl
+#   chess_gemini/prepare_policy_data.py -> chess_gemini/data/*.pt
+#   chess_gemini/train_policy.py     -> chess_gemini/kasparov_policy_*.pth
+SOP_trial/kasparov_db_*.pkl
+SOP_trial/data_chunks/
+chess_gemini/kasparov_policy_*.pth
+chess_gemini/data/*.pt
+
+# Duplicate legacy SVM probe bundle (identical to concept_probes_nnue.joblib)
+explainer/tier2_concepts/svm/artifacts/concept_probes.joblib
+explainer/tier2_concepts/svm/artifacts/concept_probes.metrics.json
+
+# Local scratch scripts & presentation-generation working files
+dossier.json
+ref.py
+SOP_trial/kuchtohai.py
+SOP_trial/test1.py
+SOP_trial/amconfused.ipynb
+build_final_presentation*.py
+create_presentation.py
+create_pdf_presentation.py
+Chess_Explainer_Implementation_Summary.*
+Chess_Position_Explainer_Presentation.*
+Final_LOP_Presentation_MATH_F366*
+Prior_Art_vs_Novelty_Slides.*
+
+# OS-specific junk
 .DS_Store
 Thumbs.db

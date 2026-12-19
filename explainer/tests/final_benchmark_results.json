@@ -1,0 +1,546 @@
+{
+  "tier2_heldout_6000": {
+    "n_probes_nnue": 61,
+    "n_probes_lc0": 64,
+    "n_shared": 61,
+    "nnue_skipped": [
+      "white.hanging_pawns",
+      "white.skewered_piece",
+      "black.fork"
+    ],
+    "overall_shared_nnue_acc": 0.9113,
+    "overall_shared_lc0_acc": 0.9187,
+    "overall_all_lc0_acc": 0.9222,
+    "overall_shared_nnue_f1": 0.6907,
+    "overall_shared_lc0_f1": 0.6771,
+    "overall_lc0_sq_f1": 0.6208,
+    "by_category": {
+      "king_safety": {
+        "n_shared": 10,
+        "nnue_mean_f1": 0.7343,
+        "lc0_mean_f1": 0.6926,
+        "delta_f1": -0.0418,
+        "nnue_mean_acc": 0.9314,
+        "lc0_mean_acc": 0.9236,
+        "lc0_mean_sq_f1": 0.7728
+      },
+      "material": {
+        "n_shared": 6,
+        "nnue_mean_f1": 0.8666,
+        "lc0_mean_f1": 0.7812,
+        "delta_f1": -0.0854,
+        "nnue_mean_acc": 0.9778,
+        "lc0_mean_acc": 0.9554,
+        "lc0_mean_sq_f1": null
+      },
+      "pawn_structure": {
+        "n_shared": 15,
+        "nnue_mean_f1": 0.71,
+        "lc0_mean_f1": 0.6981,
+        "delta_f1": -0.012,
+        "nnue_mean_acc": 0.8887,
+        "lc0_mean_acc": 0.8933,
+        "lc0_mean_sq_f1": 0.6049
+      },
+      "piece_activity": {
+        "n_shared": 22,
+        "nnue_mean_f1": 0.724,
+        "lc0_mean_f1": 0.6624,
+        "delta_f1": -0.0616,
+        "nnue_mean_acc": 0.92,
+        "lc0_mean_acc": 0.9094,
+        "lc0_mean_sq_f1": 0.6572
+      },
+      "tactics": {
+        "n_shared": 8,
+        "nnue_mean_f1": 0.3763,
+        "lc0_mean_f1": 0.5807,
+        "delta_f1": 0.2044,
+        "nnue_mean_acc": 0.8553,
+        "lc0_mean_acc": 0.9583,
+        "lc0_mean_sq_f1": 0.5654
+      }
+    },
+    "top_lc0_gains": [
+      {
+        "concept": "white.pawn_lever",
+        "category": "pawn_structure",
+        "nnue_f1": 0.5258,
+        "lc0_f1": 0.9923,
+        "delta_f1": 0.4665,
+        "lc0_sq_f1": 0.9927
+      },
+      {
+        "concept": "black.pawn_lever",
+        "category": "pawn_structure",
+        "nnue_f1": 0.5258,
+        "lc0_f1": 0.9873,
+        "delta_f1": 0.4615,
+        "lc0_sq_f1": 0.9856
+      },
+      {
+        "concept": "black.hanging_piece",
+        "category": "tactics",
+        "nnue_f1": 0.481,
+        "lc0_f1": 0.9255,
+        "delta_f1": 0.4445,
+        "lc0_sq_f1": 0.9044
+      },
+      {
+        "concept": "white.hanging_piece",
+        "category": "tactics",
+        "nnue_f1": 0.5824,
+        "lc0_f1": 0.9282,
+        "delta_f1": 0.3458,
+        "lc0_sq_f1": 0.905
+      },
+      {
+        "concept": "black.skewered_piece",
+        "category": "tactics",
+        "nnue_f1": 0.0,
+        "lc0_f1": 0.3333,
+        "delta_f1": 0.3333,
+        "lc0_sq_f1": 0.3333
+      },
+      {
+        "concept": "white.heavy_piece_battery",
+        "category": "piece_activity",
+        "nnue_f1": 0.5138,
+        "lc0_f1": 0.8466,
+        "delta_f1": 0.3328,
+        "lc0_sq_f1": 0.8021
+      },
+      {
+        "concept": "black.heavy_piece_battery",
+        "category": "piece_activity",
+        "nnue_f1": 0.5333,
+        "lc0_f1": 0.8465,
+        "delta_f1": 0.3132,
+        "lc0_sq_f1": 0.7415
+      },
+      {
+        "concept": "black.pinned_piece",
+        "category": "tactics",
+        "nnue_f1": 0.4787,
+        "lc0_f1": 0.7121,
+        "delta_f1": 0.2334,
+        "lc0_sq_f1": 0.6742
+      }
+    ],
+    "top_nnue_wins": [
+      {
+        "concept": "black.isolated_queen_pawn",
+        "category": "pawn_structure",
+        "nnue_f1": 0.9922,
+        "lc0_f1": 0.5705,
+        "delta_f1": -0.4217,
+        "lc0_sq_f1": 0.509
+      },
+      {
+        "concept": "white.isolated_queen_pawn",
+        "category": "pawn_structure",
+        "nnue_f1": 0.963,
+        "lc0_f1": 0.5536,
+        "delta_f1": -0.4094,
+        "lc0_sq_f1": 0.404
+      },
+      {
+        "concept": "black.bishop_pair",
+        "category": "piece_activity",
+        "nnue_f1": 0.9184,
+        "lc0_f1": 0.5775,
+        "delta_f1": -0.3409,
+        "lc0_sq_f1": null
+      },
+      {
+        "concept": "white.bishop_pair",
+        "category": "piece_activity",
+        "nnue_f1": 0.9362,
+        "lc0_f1": 0.6119,
+        "delta_f1": -0.3243,
+        "lc0_sq_f1": null
+      },
+      {
+        "concept": "black.space_advantage",
+        "category": "piece_activity",
+        "nnue_f1": 0.8596,
+        "lc0_f1": 0.5492,
+        "delta_f1": -0.3104,
+        "lc0_sq_f1": null
+      },
+      {
+        "concept": "white.space_advantage",
+        "category": "piece_activity",
+        "nnue_f1": 0.9405,
+        "lc0_f1": 0.6864,
+        "delta_f1": -0.2541,
+        "lc0_sq_f1": null
+      }
+    ]
+  },
+  "live_12pos_pipeline": {
+    "n_positions": 12,
+    "live_agreement_vs_hardcoded": {
+      "svm_nnue": {
+        "micro_precision": 0.6375,
+        "micro_recall": 0.7183,
+        "micro_f1": 0.6755,
+        "square_localization_hit_rate": 0.0,
+        "square_hits": "0/36",
+        "top1_salience_match": "4/12"
+      },
+      "svm_lc0": {
+        "micro_precision": 0.5524,
+        "micro_recall": 0.8169,
+        "micro_f1": 0.6591,
+        "square_localization_hit_rate": 0.9778,
+        "square_hits": "44/45",
+        "top1_salience_match": "7/12"
+      }
+    },
+    "latency_ms": {
+      "tier1_d14_ms": 186.74,
+      "tier1_d18_ms": 926.02,
+      "tier2_hardcoded_ms": 0.79,
+      "tier2_svm_nnue_ms": 14.8,
+      "tier2_svm_lc0_ms": 49.14,
+      "tier3_hybrid_ms": 60.54,
+      "counterfactual_d14_ms": 4100.88,
+      "total_pre_llm_hardcoded_d14_ms": 248.07,
+      "total_pre_llm_lc0_d14_ms": 296.42
+    },
+    "per_position": [
+      {
+        "name": "Symmetric IQP",
+        "n_gt_concepts": 10,
+        "top1_hardcoded": "white.bad_bishop",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov, Gary vs. Beade, Cesar (1991, Galicia simul, ECO D32)",
+        "top_precedent_sim": 0.9278,
+        "top1_svm_nnue": "black.back_rank_weakness",
+        "top1_svm_lc0": "white.isolated_queen_pawn"
+      },
+      {
+        "name": "Sicilian Richter-Rauzer Nd4",
+        "n_gt_concepts": 4,
+        "top1_hardcoded": "black.pinned_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov, Gary vs. Shirov, Alexei (1994, Horgen CS, ECO B33)",
+        "top_precedent_sim": 0.8689,
+        "top1_svm_nnue": "black.king_under_pressure",
+        "top1_svm_lc0": "white.hanging_piece"
+      },
+      {
+        "name": "Sicilian Richter-Rauzer (Black)",
+        "n_gt_concepts": 1,
+        "top1_hardcoded": "white.mobility_advantage",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Olafsson, Helgi vs. Kasparov, Gary (1995, Reykjavik TV rapid, ECO B67)",
+        "top_precedent_sim": 1.0,
+        "top1_svm_nnue": "black.pinned_piece",
+        "top1_svm_lc0": "black.hanging_piece"
+      },
+      {
+        "name": "Absolute Pin (Bg5-Nf6-Ke8)",
+        "n_gt_concepts": 4,
+        "top1_hardcoded": "black.pinned_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Rogers,I vs. Kasparov,G (2001, EUR-ASIA Rapid Match, ECO D00)",
+        "top_precedent_sim": 0.7711,
+        "top1_svm_nnue": "white.hanging_piece",
+        "top1_svm_lc0": "black.pinned_piece"
+      },
+      {
+        "name": "Knight Fork (Nc7+)",
+        "n_gt_concepts": 7,
+        "top1_hardcoded": "white.hanging_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Karpov, Anatoly vs. Kasparov, Gary (1984, World Championship 31th-KK1, ECO C42)",
+        "top_precedent_sim": 0.6692,
+        "top1_svm_nnue": "white.hanging_piece",
+        "top1_svm_lc0": "white.hanging_piece"
+      },
+      {
+        "name": "Back-Rank Weakness",
+        "n_gt_concepts": 4,
+        "top1_hardcoded": "white.rook_open_file",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov, Gary vs. Larso, E. (1995, Internet sim1, ECO D38)",
+        "top_precedent_sim": 0.6761,
+        "top1_svm_nnue": "white.passed_pawn",
+        "top1_svm_lc0": "white.rook_open_file"
+      },
+      {
+        "name": "Protected Outpost (Nd5)",
+        "n_gt_concepts": 4,
+        "top1_hardcoded": "white.hanging_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov, Gary vs. Freire, R. (1991, Galicia simul, ECO C66)",
+        "top_precedent_sim": 0.7651,
+        "top1_svm_nnue": "white.back_rank_weakness",
+        "top1_svm_lc0": "white.hanging_piece"
+      },
+      {
+        "name": "Rook Skewer (Re1-Qe4-Ke8)",
+        "n_gt_concepts": 10,
+        "top1_hardcoded": "black.hanging_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov,G vs. Kramnik,V (2000, Braingames WCC, ECO C67)",
+        "top_precedent_sim": 0.6016,
+        "top1_svm_nnue": "white.passed_pawn",
+        "top1_svm_lc0": "black.hanging_piece"
+      },
+      {
+        "name": "Passed & Doubled Pawns",
+        "n_gt_concepts": 4,
+        "top1_hardcoded": "white.passed_pawn",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov,G vs. Karpov,Ana (2009, Blitz Match, ECO D31)",
+        "top_precedent_sim": 0.7284,
+        "top1_svm_nnue": "white.passed_pawn",
+        "top1_svm_lc0": "white.passed_pawn"
+      },
+      {
+        "name": "French Bad Bishop",
+        "n_gt_concepts": 6,
+        "top1_hardcoded": "white.pinned_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov, Gary vs. Short, Nigel D (1987, Brussels blitz, ECO E14)",
+        "top_precedent_sim": 0.9556,
+        "top1_svm_nnue": "white.pinned_piece",
+        "top1_svm_lc0": "black.pawn_lever"
+      },
+      {
+        "name": "Rook on 7th + Battery",
+        "n_gt_concepts": 10,
+        "top1_hardcoded": "white.back_rank_weakness",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Kasparov,G vs. Bivoj,Fridrich (2008, Simul, ECO C41)",
+        "top_precedent_sim": 0.6484,
+        "top1_svm_nnue": "black.hanging_piece",
+        "top1_svm_lc0": "black.hanging_piece"
+      },
+      {
+        "name": "King Under Pressure",
+        "n_gt_concepts": 7,
+        "top1_hardcoded": "white.hanging_piece",
+        "n_tier3_precedents": 3,
+        "top_precedent": "Comp Fritz 3 vs. Kasparov, Gary (1994, Munich Intel Express m, ECO D41)",
+        "top_precedent_sim": 0.6377,
+        "top1_svm_nnue": "white.hanging_piece",
+        "top1_svm_lc0": "white.hanging_piece"
+      }
+    ]
+  },
+  "tier3_ablation_500": {
+    "n_queries": 500,
+    "min_move": 8,
+    "n_exact_fen_in_db": 37,
+    "n_unseen_positions": 463,
+    "methods": {
+      "exact_fen": {
+        "overall": {
+          "n": 500,
+          "coverage": 0.074,
+          "hit@1": 0.062,
+          "hit@3": 0.064,
+          "concept_jaccard@3": 1.0,
+          "pawn_sim@3": 1.0,
+          "mean_latency_ms": 0.0
+        },
+        "unseen_only": {
+          "n": 463,
+          "coverage": 0.0,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "concept_jaccard@3": 0.0,
+          "pawn_sim@3": 0.0,
+          "mean_latency_ms": 0.0
+        }
+      },
+      "latent_only": {
+        "overall": {
+          "n": 500,
+          "coverage": 1.0,
+          "hit@1": 0.094,
+          "hit@3": 0.15,
+          "concept_jaccard@3": 0.3515,
+          "pawn_sim@3": 0.6768,
+          "mean_latency_ms": 42.05
+        },
+        "unseen_only": {
+          "n": 463,
+          "coverage": 1.0,
+          "hit@1": 0.0367,
+          "hit@3": 0.0864,
+          "concept_jaccard@3": 0.3123,
+          "pawn_sim@3": 0.6536,
+          "mean_latency_ms": 41.43
+        }
+      },
+      "symbolic_only": {
+        "overall": {
+          "n": 500,
+          "coverage": 1.0,
+          "hit@1": 0.094,
+          "hit@3": 0.15,
+          "concept_jaccard@3": 0.538,
+          "pawn_sim@3": 0.7212,
+          "mean_latency_ms": 114.59
+        },
+        "unseen_only": {
+          "n": 463,
+          "coverage": 1.0,
+          "hit@1": 0.041,
+          "hit@3": 0.0907,
+          "concept_jaccard@3": 0.5079,
+          "pawn_sim@3": 0.701,
+          "mean_latency_ms": 112.85
+        }
+      },
+      "hybrid": {
+        "overall": {
+          "n": 500,
+          "coverage": 1.0,
+          "hit@1": 0.104,
+          "hit@3": 0.15,
+          "concept_jaccard@3": 0.4704,
+          "pawn_sim@3": 0.7272,
+          "mean_latency_ms": 42.57
+        },
+        "unseen_only": {
+          "n": 463,
+          "coverage": 1.0,
+          "hit@1": 0.0475,
+          "hit@3": 0.0886,
+          "concept_jaccard@3": 0.4358,
+          "pawn_sim@3": 0.7074,
+          "mean_latency_ms": 42.39
+        }
+      }
+    }
+  },
+  "move_verifier_stress_20": {
+    "valid_cases": 10,
+    "false_positives": 0,
+    "valid_pass_rate": 1.0,
+    "hallucinated_cases": 10,
+    "hallucinations_caught": 10,
+    "catch_rate": 1.0
+  },
+  "template_vs_llm": {
+    "iqp_fen": "r1bq1rk1/pp2bppp/2n2n2/3p4/3P4/2NB1N2/PP3PPP/R1BQ1RK1 w - - 0 10",
+    "rauzer_fen": "r1bqkb1r/pp3ppp/2np1n2/4p1B1/3NP3/2N5/PPP2PPP/R2QKB1R w KQkq - 0 7",
+    "iqp_top_precedent": {
+      "game_label": "Kasparov, Gary vs. Beade, Cesar (1991, Galicia simul, ECO D32)",
+      "fen": "r1bq1rk1/pp3ppp/2n2n2/1B1p4/1b1P4/2N2N2/PP3PPP/R1BQ1RK1 w - - 3 10",
+      "similarity": 0.9278,
+      "continuation_san": [
+        "Bxc6",
+        "bxc6",
+        "Ne5",
+        "Bxc3",
+        "bxc3",
+        "Ne4"
+      ],
+      "white": "Kasparov, Gary",
+      "black": "Beade, Cesar",
+      "event": "Galicia simul",
+      "year": "1991",
+      "eco": "D32",
+      "result": "1/2-1/2",
+      "move_number": 10,
+      "side_to_move": "white",
+      "game_idx": 795,
+      "master_move_san": "Bxc6",
+      "latent_similarity": 0.8687,
+      "concept_similarity": 1.0,
+      "pawn_similarity": 1.0,
+      "match_type": "same_pawn_structure",
+      "shared_concepts": [
+        "black.back_rank_weakness",
+        "black.isolated_queen_pawn",
+        "white.back_rank_weakness",
+        "white.isolated_queen_pawn",
+        "black.isolated_pawn",
+        "white.isolated_pawn",
+        "black.bad_bishop",
+        "white.bad_bishop"
+      ],
+      "continuation_motifs": [
+        "capture",
+        "sacrifice"
+      ],
+      "continuation_effects": [
+        "appeared black backward pawn [c6]",
+        "appeared black bishop pair [b4, c8]",
+        "relocated black isolated pawn [a7]",
+        "disappeared black isolated queen pawn"
+      ],
+      "move_legal_in_query": false,
+      "matches_engine_top_pv": false
+    },
+    "template_iqp": {
+      "text": "Evaluation +0.41: White is slightly better.\nThe engine recommends h3: 10. h3 h6 11. Bf4 Be6 12. Re1 Re8.\nAlternatives: Ne5 (+0.25), Bf4 (+0.12).\nKey features:\n  - White bad bishop: bishop on c1\n  - Black bad bishop: bishop on c8\n  - White isolated queen pawn: isolated d-pawn\n  - White back rank weakness: king on g1 has no escape square off the back rank\n  - Black isolated queen pawn: isolated d-pawn\n  - Black back rank weakness: king on g8 has no escape square off the back rank\nHistorical precedent (same pawn structure, sim 0.93): Kasparov, Gary vs. Beade, Cesar (1991, Galicia simul, ECO D32) continued 10. Bxc6 bxc6 11. Ne5 Bxc3 \u2014 shared concepts: black back rank weakness, black isolated queen pawn, white back rank weakness.",
+      "metrics": {
+        "word_count": 125,
+        "causal_connectives": 0,
+        "cites_tier3_precedent": true,
+        "verifier_ok": true,
+        "verifier_illegal_moves": [],
+        "moves_checked": 11
+      }
+    },
+    "template_counterfactual_bc4": {
+      "text": "Bc4 is a blunder (about 4.5 pawns worse than Bxf6). After it, Black is winning (-3.32).\nBest play continues 7. Bc4 Nxd4 8. Bxf6 Qxf6 9. Nd5 Qd8.\nConceptually: appeared black material advantage; disappeared white hanging piece; disappeared white mobility advantage.",
+      "metrics": {
+        "word_count": 41,
+        "causal_connectives": 0,
+        "cites_tier3_precedent": false,
+        "verifier_ok": true,
+        "verifier_illegal_moves": [],
+        "moves_checked": 8
+      }
+    },
+    "gemini_model": "gemini-3.5-flash-lite",
+    "gemini_iqp_elo900": {
+      "text": "Hello! Looking at our position, White is slightly better with a small edge of about +0.41, and Black has no immediate threats right now. \n\nThe main feature here is that both sides have an isolated queen pawn on d4 and d5. An isolated pawn is one with no friendly pawns beside it to help defend it. It gives us extra space and piece activity, but it can also become a long-term target. \n\nOur light-squared bishop on c1 is currently a \"bad bishop\"\u2014meaning it is hemmed in by our own pawns fixed on the same color. A great plan for us is to activate our pieces, perhaps bringing our bishop to f4 or knight to e5 to control more space, as seen in the engine's main line starting with **10. h3**.\n\nInterestingly, Garry Kasparov faced this exact kind of pawn structure. In *Kasparov vs. Ivanchuk (1999)*, White played **11. a3** and expanded with moves like **12. Bc2** and **13. d5**, fighting for mobility and activating the pieces. Let's keep our pieces active and maintain that slight pressure!",
+      "latency_ms": 1901.4,
+      "attempts": 1,
+      "metrics": {
+        "word_count": 176,
+        "causal_connectives": 0,
+        "cites_tier3_precedent": true,
+        "verifier_ok": true,
+        "verifier_illegal_moves": [],
+        "moves_checked": 4
+      }
+    },
+    "gemini_iqp_elo2100": {
+      "text": "At an evaluation of +0.41, White holds a slight, enduring edge out of the opening. The structural landscape is defined by symmetrical isolated queen pawns on d4 and d5. Both sides must grapple with the long-term static liabilities of these IQPs, balanced dynamically by piece activity and space. Furthermore, both positions feature back-rank weaknesses for the kings on g1 and g8, and both light-squared bishops (on c1 and c8) are temporarily hampered by their own fixed pawn structures, though they remain focal points for future activation. \n\nLooking at the engine's Multi-PV, White has three primary candidate moves:\n\n* **10. h3 (+0.41)**: The engine's top choice. It prevents Black from landing a piece on g4, maintaining proportional control. The anticipated continuation runs 10... h6 11. Bf4 Be6 12. Re1 Re8 13. Rc1 Bd6, developing harmoniously and contesting the central files.\n* **10. Ne5 (+0.25)**: A more direct central centralization. After 10... Bd6 11. Bf4 h6 12. Bc2 Be6 13. Nxc6 bxc6, White exchanges on c6 to saddle Black with hanging or doubled c-pawns, though it slightly reduces White's immediate initiative.\n* **10. Bf4 (+0.12)**: Immediately developing the bad bishop. Black responds with 10... Bg4, pinning the knight and challenging White's control over d4, leading to complications after 11. Be5 Nd7 12. h3 Ndxe5 13. dxe5 Bxf3.\n\nThis IQP structure invites comparison to historical master practice. In *Kasparov vs. Beade (1991)*, a game sharing identical pawn structures and conceptual profiles (White and Black isolated queen pawns, back-rank weaknesses), the thematic continuation featured piece maneuvers like 10. Bxc6 bxc6 11. Ne5 Bxc3 12. bxc3 Ne4, illustrating how both sides contest the c-file and central outposts. Similarly, in *Kasparov vs. Yurtaev (1981)*, the plan emphasized kingside preparation and spatial consolidation. Closer to home, the move sequence from *Kasparov vs. Ivanchuk (1999)* demonstrates flank action with 11. a3 (which is fully legal here, though not the engine's primary choice), aiming to restrict opponent minor pieces like the knight on a5 and exploiting the white mobility advantage against Black's restricted bishop on c8.\n\nThere is no immediate tactical threat from Black (null-move probe detects no significant danger), so White can safely proceed with prophylaxis like **10. h3** or direct central occupation via **10. Ne5**. Focus on piece coordination, keeping the d4-pawn securely blockaded or supported, and preparing a later rook lift or minor-piece swap that leverages your slight spatial pull.",
+      "latency_ms": 3194.8,
+      "attempts": 1,
+      "metrics": {
+        "word_count": 394,
+        "causal_connectives": 2,
+        "cites_tier3_precedent": true,
+        "verifier_ok": true,
+        "verifier_illegal_moves": [],
+        "moves_checked": 32
+      }
+    },
+    "gemini_counterfactual_bc4": {
+      "text": "Playing Bc4 is a severe blunder that drops our advantage and leaves us in a losing position. According to the engine, this move turns our evaluation from a healthy +1.14 down to -3.32. \n\nIf we play **Bc4**, Black immediately responds with **Nxd4**, capturing our hanging piece\u2014a piece that is attacked and either undefended or attacked by a cheaper piece. The engine's refutation continues with **8. Bxf6 Qxf6 9. Nd5 Qd8 10. f4 Nc6**, which shifts the material balance heavily in Black's favor.\n\nWhy does this happen? Right now, our knight on d4 is vulnerable and our knight on f6 is pinned to the queen on d8 by our bishop on g5. A pinned piece is a piece that cannot or should not move because it shields the king or a more valuable piece. By playing Bc4 instead of addressing the tension with **7. Bxf6 gxf6 8. Nf5**, we allow Black to win material and untangle their position, completely neutralizing our mobility advantage (where our pieces currently enjoy 35 available moves to Black's 24). \n\nLooking at master practice, games like *Kasparov vs. Shirov (1994)* and *Kasparov vs. Kramnik (1994)* handle this pawn structure by leveraging the pinned knight on f6 and exploiting Black's backward pawn on d6, rather than handing over our central knight. Stick to the engine's top choice, **Bxf6**, to keep the pressure on!",
+      "latency_ms": 11854.2,
+      "attempts": 1,
+      "metrics": {
+        "word_count": 225,
+        "causal_connectives": 3,
+        "cites_tier3_precedent": true,
+        "verifier_ok": true,
+        "verifier_illegal_moves": [],
+        "moves_checked": 14
+      }
+    }
+  }
+}

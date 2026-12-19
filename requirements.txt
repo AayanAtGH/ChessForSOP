@@ -1,0 +1,15 @@
+# Core chess & scientific computing
+python-chess>=1.10.0
+numpy>=1.26.0
+scipy>=1.12.0
+pandas>=2.2.0
+
+# Deep learning (NNUE, ResNet Policy Network, Lc0 SE-ResNet probing)
+torch>=2.2.0
+
+# Linear concept probes (Tier 2 SVM backend)
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Grounded LLM synthesis (Tier 4 Gemini backend — optional; offline template mode needs no key)
+google-genai>=1.0.0

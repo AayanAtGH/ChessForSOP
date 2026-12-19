@@ -1,0 +1,43 @@
+{
+  "total_queries": 1895,
+  "metrics": {
+    "hit@1": 0.29762532981530343,
+    "hit@5": 0.5688654353562005,
+    "hit@10": 0.7007915567282322,
+    "hit@20": 0.8596306068601584,
+    "mrr": 0.43070943469707795,
+    "mean_first_rank": 8.54353562005277
+  },
+  "crosstabs": {
+    "n_with_sf": 1895,
+    "both_hit": 340,
+    "policy_only": 224,
+    "sf_only": 724,
+    "neither": 607,
+    "both_hit_pct": 17.941952506596305,
+    "policy_only_pct": 11.820580474934037,
+    "sf_only_pct": 38.20580474934037,
+    "neither_pct": 32.031662269129285
+  },
+  "stratified": {
+    "fen_matched": {
+      "n": 371,
+      "hit@1": 0.7412398921832885,
+      "both_hit": 146,
+      "policy_only": 129,
+      "sf_only": 44,
+      "neither": 52
+    },
+    "fen_unmatched": {
+      "n": 1524,
+      "hit@1": 0.18963254593175852,
+      "both_hit": 194,
+      "policy_only": 95,
+      "sf_only": 680,
+      "neither": 555
+    },
+    "total_policy_only": 224,
+    "policy_only_from_matched": 129,
+    "policy_only_from_unmatched": 95
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "metrics": {
+    "white.isolated_pawn": {
+      "positives": 2426,
+      "base_rate": 0.4043,
+      "accuracy": 0.8475,
+      "precision": 0.7854,
+      "recall": 0.8249,
+      "f1": 0.8047
+    },
+    "white.isolated_queen_pawn": {
+      "positives": 540,
+      "base_rate": 0.09,
+      "accuracy": 0.9933,
+      "precision": 0.9369,
+      "recall": 0.9905,
+      "f1": 0.963
+    },
+    "white.doubled_pawns": {
+      "positives": 625,
+      "base_rate": 0.1042,
+      "accuracy": 0.8908,
+      "precision": 0.4944,
+      "recall": 0.6822,
+      "f1": 0.5733
+    },
+    "white.backward_pawn": {
+      "positives": 913,
+      "base_rate": 0.1522,
+      "accuracy": 0.8683,
+      "precision": 0.5217,
+      "recall": 0.7811,
+      "f1": 0.6256
+    },
+    "white.passed_pawn": {
+      "positives": 1297,
+      "base_rate": 0.2162,
+      "accuracy": 0.9208,
+      "precision": 0.7866,
+      "recall": 0.8292,
+      "f1": 0.8073
+    },
+    "white.pawn_lever": {
+      "positives": 1041,
+      "base_rate": 0.1735,
+      "accuracy": 0.7775,
+      "precision": 0.4253,
+      "recall": 0.6884,
+      "f1": 0.5258
+    },
+    "white.many_pawn_islands": {
+      "positives": 1270,
+      "base_rate": 0.2117,
+      "accuracy": 0.8492,
+      "precision": 0.6023,
+      "recall": 0.8379,
+      "f1": 0.7008
+    },
+    "white.outpost": {
+      "positives": 426,
+      "base_rate": 0.071,
+      "accuracy": 0.9108,
+      "precision": 0.3937,
+      "recall": 0.625,
+      "f1": 0.4831
+    },
+    "white.bishop_pair": {
+      "positives": 572,
+      "base_rate": 0.0953,
+      "accuracy": 0.9875,
+      "precision": 0.9167,
+      "recall": 0.9565,
+      "f1": 0.9362
+    },
+    "white.bad_bishop": {
+      "positives": 609,
+      "base_rate": 0.1015,
+      "accuracy": 0.8825,
+      "precision": 0.4356,
+      "recall": 0.7652,
+      "f1": 0.5552
+    },
+    "white.rook_open_file": {
+      "positives": 1955,
+      "base_rate": 0.3258,
+      "accuracy": 0.8317,
+      "precision": 0.7133,
+      "recall": 0.8082,
+      "f1": 0.7578
+    },
+    "white.rook_semi_open_file": {
+      "positives": 1313,
+      "base_rate": 0.2188,
+      "accuracy": 0.8292,
+      "precision": 0.605,
+      "recall": 0.7714,
+      "f1": 0.6782
+    },
+    "white.rook_on_seventh": {
+      "positives": 241,
+      "base_rate": 0.0402,
+      "accuracy": 0.9958,
+      "precision": 0.9388,
+      "recall": 0.9583,
+      "f1": 0.9485
+    },
+    "white.heavy_piece_battery": {
+      "positives": 711,
+      "base_rate": 0.1185,
+      "accuracy": 0.8533,
+      "precision": 0.4043,
+      "recall": 0.7045,
+      "f1": 0.5138
+    },
+    "white.knight_on_rim": {
+      "positives": 378,
+      "base_rate": 0.063,
+      "accuracy": 0.9992,
+      "precision": 1.0,
+      "recall": 0.9861,
+      "f1": 0.993
+    },
+    "white.undeveloped_minor_pieces": {
+      "positives": 55,
+      "base_rate": 0.0092,
+      "accuracy": 0.9883,
+      "precision": 0.5,
+      "recall": 0.7143,
+      "f1": 0.5882
+    },
+    "white.space_advantage": {
+      "positives": 1837,
+      "base_rate": 0.3062,
+      "accuracy": 0.9642,
+      "precision": 0.914,
+      "recall": 0.9687,
+      "f1": 0.9405
+    },
+    "white.mobility_advantage": {
+      "positives": 1693,
+      "base_rate": 0.2822,
+      "accuracy": 0.7925,
+      "precision": 0.6056,
+      "recall": 0.7676,
+      "f1": 0.677
+    },
+    "white.weak_pawn_shield": {
+      "positives": 428,
+      "base_rate": 0.0713,
+      "accuracy": 0.9575,
+      "precision": 0.6111,
+      "recall": 0.88,
+      "f1": 0.7213
+    },
+    "white.king_in_center": {
+      "positives": 277,
+      "base_rate": 0.0462,
+      "accuracy": 0.9833,
+      "precision": 0.8028,
+      "recall": 0.9048,
+      "f1": 0.8507
+    },
+    "white.open_file_near_king": {
+      "positives": 1610,
+      "base_rate": 0.2683,
+      "accuracy": 0.8725,
+      "precision": 0.7162,
+      "recall": 0.8544,
+      "f1": 0.7792
+    },
+    "white.king_under_pressure": {
+      "positives": 195,
+      "base_rate": 0.0325,
+      "accuracy": 0.9517,
+      "precision": 0.3065,
+      "recall": 0.5588,
+      "f1": 0.3958
+    },
+    "white.back_rank_weakness": {
+      "positives": 1989,
+      "base_rate": 0.3315,
+      "accuracy": 0.9,
+      "precision": 0.8218,
+      "recall": 0.892,
+      "f1": 0.8554
+    },
+    "white.pinned_piece": {
+      "positives": 790,
+      "base_rate": 0.1317,
+      "accuracy": 0.8192,
+      "precision": 0.3606,
+      "recall": 0.6831,
+      "f1": 0.472
+    },
+    "white.hanging_piece": {
+      "positives": 1291,
+      "base_rate": 0.2152,
+      "accuracy": 0.7908,
+      "precision": 0.4902,
+      "recall": 0.7172,
+      "f1": 0.5824
+    },
+    "white.fork": {
+      "positives": 83,
+      "base_rate": 0.0138,
+      "accuracy": 0.9717,
+      "precision": 0.1739,
+      "recall": 0.2105,
+      "f1": 0.1905
+    },
+    "white.discovered_attack_potential": {
+      "positives": 246,
+      "base_rate": 0.041,
+      "accuracy": 0.9192,
+      "precision": 0.3009,
+      "recall": 0.6538,
+      "f1": 0.4121
+    },
+    "white.material_advantage": {
+      "positives": 1764,
+      "base_rate": 0.294,
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.994,
+      "f1": 0.997
+    },
+    "white.exchange_up": {
+      "positives": 255,
+      "base_rate": 0.0425,
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.9583,
+      "f1": 0.9787
+    },
+    "white.opposite_colored_bishops": {
+      "positives": 419,
+      "base_rate": 0.0698,
+      "accuracy": 0.9383,
+      "precision": 0.5603,
+      "recall": 0.7386,
+      "f1": 0.6373
+    },
+    "black.isolated_pawn": {
+      "positives": 2468,
+      "base_rate": 0.4113,
+      "accuracy": 0.8542,
+      "precision": 0.8024,
+      "recall": 0.8379,
+      "f1": 0.8198
+    },
+    "black.isolated_queen_pawn": {
+      "positives": 641,
+      "base_rate": 0.1068,
+      "accuracy": 0.9983,
+      "precision": 0.9922,
+      "recall": 0.9922,
+      "f1": 0.9922
+    },
+    "black.doubled_pawns": {
+      "positives": 486,
+      "base_rate": 0.081,
+      "accuracy": 0.9325,
+      "precision": 0.5512,
+      "recall": 0.7447,
+      "f1": 0.6335
+    },
+    "black.backward_pawn": {
+      "positives": 1188,
+      "base_rate": 0.198,
+      "accuracy": 0.8458,
+      "precision": 0.5448,
+      "recall": 0.7488,
+      "f1": 0.6307
+    },
+    "black.passed_pawn": {
+      "positives": 1068,
+      "base_rate": 0.178,
+      "accuracy": 0.9167,
+      "precision": 0.7222,
+      "recall": 0.7959,
+      "f1": 0.7573
+    },
+    "black.pawn_lever": {
+      "positives": 1041,
+      "base_rate": 0.1735,
+      "accuracy": 0.7775,
+      "precision": 0.4253,
+      "recall": 0.6884,
+      "f1": 0.5258
+    },
+    "black.hanging_pawns": {
+      "positives": 37,
+      "base_rate": 0.0062,
+      "accuracy": 0.995,
+      "precision": 0.8,
+      "recall": 0.4444,
+      "f1": 0.5714
+    },
+    "black.many_pawn_islands": {
+      "positives": 1299,
+      "base_rate": 0.2165,
+      "accuracy": 0.8625,
+      "precision": 0.6492,
+      "recall": 0.8053,
+      "f1": 0.7189
+    },
+    "black.outpost": {
+      "positives": 577,
+      "base_rate": 0.0962,
+      "accuracy": 0.9233,
+      "precision": 0.6182,
+      "recall": 0.7786,
+      "f1": 0.6892
+    },
+    "black.bishop_pair": {
+      "positives": 528,
+      "base_rate": 0.088,
+      "accuracy": 0.9867,
+      "precision": 0.8654,
+      "recall": 0.9783,
+      "f1": 0.9184
+    },
+    "black.bad_bishop": {
+      "positives": 476,
+      "base_rate": 0.0793,
+      "accuracy": 0.9025,
+      "precision": 0.4241,
+      "recall": 0.7204,
+      "f1": 0.5339
+    },
+    "black.rook_open_file": {
+      "positives": 1727,
+      "base_rate": 0.2878,
+      "accuracy": 0.8383,
+      "precision": 0.6794,
+      "recall": 0.8256,
+      "f1": 0.7454
+    },
+    "black.rook_semi_open_file": {
+      "positives": 1290,
+      "base_rate": 0.215,
+      "accuracy": 0.8333,
+      "precision": 0.5701,
+      "recall": 0.7733,
+      "f1": 0.6564
+    },
+    "black.rook_on_seventh": {
+      "positives": 164,
+      "base_rate": 0.0273,
+      "accuracy": 0.9975,
+      "precision": 0.9375,
+      "recall": 0.9677,
+      "f1": 0.9524
+    },
+    "black.heavy_piece_battery": {
+      "positives": 465,
+      "base_rate": 0.0775,
+      "accuracy": 0.9067,
+      "precision": 0.4507,
+      "recall": 0.6531,
+      "f1": 0.5333
+    },
+    "black.knight_on_rim": {
+      "positives": 514,
+      "base_rate": 0.0857,
+      "accuracy": 0.9967,
+      "precision": 1.0,
+      "recall": 0.9661,
+      "f1": 0.9828
+    },
+    "black.undeveloped_minor_pieces": {
+      "positives": 166,
+      "base_rate": 0.0277,
+      "accuracy": 0.9642,
+      "precision": 0.4545,
+      "recall": 0.6579,
+      "f1": 0.5376
+    },
+    "black.space_advantage": {
+      "positives": 557,
+      "base_rate": 0.0928,
+      "accuracy": 0.9725,
+      "precision": 0.8279,
+      "recall": 0.8938,
+      "f1": 0.8596
+    },
+    "black.mobility_advantage": {
+      "positives": 459,
+      "base_rate": 0.0765,
+      "accuracy": 0.8825,
+      "precision": 0.3631,
+      "recall": 0.5816,
+      "f1": 0.4471
+    },
+    "black.weak_pawn_shield": {
+      "positives": 511,
+      "base_rate": 0.0852,
+      "accuracy": 0.9633,
+      "precision": 0.7143,
+      "recall": 0.8427,
+      "f1": 0.7732
+    },
+    "black.king_in_center": {
+      "positives": 283,
+      "base_rate": 0.0472,
+      "accuracy": 0.9808,
+      "precision": 0.7302,
+      "recall": 0.8846,
+      "f1": 0.8
+    },
+    "black.open_file_near_king": {
+      "positives": 1771,
+      "base_rate": 0.2952,
+      "accuracy": 0.8883,
+      "precision": 0.7635,
+      "recall": 0.8401,
+      "f1": 0.8
+    },
+    "black.king_under_pressure": {
+      "positives": 364,
+      "base_rate": 0.0607,
+      "accuracy": 0.9233,
+      "precision": 0.4196,
+      "recall": 0.6351,
+      "f1": 0.5054
+    },
+    "black.back_rank_weakness": {
+      "positives": 2137,
+      "base_rate": 0.3562,
+      "accuracy": 0.8933,
+      "precision": 0.8268,
+      "recall": 0.9011,
+      "f1": 0.8624
+    },
+    "black.pinned_piece": {
+      "positives": 955,
+      "base_rate": 0.1592,
+      "accuracy": 0.7858,
+      "precision": 0.3844,
+      "recall": 0.6344,
+      "f1": 0.4787
+    },
+    "black.skewered_piece": {
+      "positives": 35,
+      "base_rate": 0.0058,
+      "accuracy": 0.9833,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "black.hanging_piece": {
+      "positives": 1760,
+      "base_rate": 0.2933,
+      "accuracy": 0.6367,
+      "precision": 0.4235,
+      "recall": 0.5565,
+      "f1": 0.481
+    },
+    "black.discovered_attack_potential": {
+      "positives": 259,
+      "base_rate": 0.0432,
+      "accuracy": 0.9358,
+      "precision": 0.3086,
+      "recall": 0.5435,
+      "f1": 0.3937
+    },
+    "black.material_advantage": {
+      "positives": 835,
+      "base_rate": 0.1392,
+      "accuracy": 0.995,
+      "precision": 0.9878,
+      "recall": 0.9759,
+      "f1": 0.9818
+    },
+    "black.exchange_up": {
+      "positives": 142,
+      "base_rate": 0.0237,
+      "accuracy": 0.9983,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.9677
+    },
+    "black.opposite_colored_bishops": {
+      "positives": 419,
+      "base_rate": 0.0698,
+      "accuracy": 0.9383,
+      "precision": 0.5603,
+      "recall": 0.7386,
+      "f1": 0.6373
+    }
+  },
+  "skipped": {
+    "white.hanging_pawns": "only 7 positives / 5993 negatives",
+    "white.skewered_piece": "only 4 positives / 5996 negatives",
+    "black.fork": "only 14 positives / 5986 negatives"
+  },
+  "representation": {
+    "type": "nnue_preactivations",
+    "layers": [
+      "fc1",
+      "fc2",
+      "fc3"
+    ],
+    "dim": 672,
+    "weights": "C:\\Users\\Asus\\Desktop\\CodingPrac\\CHESS\\SOP_trial\\nnue_weights.pth"
+  },
+  "n_positions": 6000,
+  "pgn": "C:\\Users\\Asus\\Desktop\\CodingPrac\\CHESS\\SOP_trial\\Kasparov.pgn"
+}
